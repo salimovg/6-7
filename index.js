@@ -1,0 +1,28 @@
+const fs = require("fs")
+
+// 1-modul
+// fs.mkdirSync('src')
+// fs.mkdirSync("src/components")
+// fs.mkdirSync("src/components/nav")
+// fs.mkdirSync('src/components/nav/NavBar')
+// fs.mkdirSync('src/components/nav/NavBarMenu')
+// fs.mkdirSync('src/components/nav/NavBarSearch')
+// fs.appendFileSync("src/components/nav/NavBar/index.js", "")
+// fs.appendFileSync("src/components/nav/NavBarMenu/index.js", "")
+// fs.appendFileSync("src/components/nav/NavBarSearch/index.js", "")
+
+// 2-modul
+// fs.mkdirSync("second module/_int_tests_")
+// fs.mkdirSync("second module/_mock_")
+// fs.mkdirSync("second module/_tests_")
+// fs.mkdirSync("second module/coverage")
+// fs.mkdirSync("second module/dist")
+// fs.mkdirSync("second module/docs")
+// fs.mkdirSync("second module/public")
+// fs.mkdirSync("second module/script")
+// fs.mkdirSync("second module/src")
+// fs.mkdirSync("second module/docs/api")
+// fs.mkdirSync("second module/script/deployment")
+// fs.appendFileSync("second module/src/.gitignore", "")
+// fs.appendFileSync("second module/src/index.js", "")
+// fs.appendFileSync("second module/src/package.json", "")
